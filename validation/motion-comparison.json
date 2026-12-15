@@ -1,0 +1,1 @@
+{"old": {"file": "../NailongStainedGlass_v1.1/previews/glass_24s.mp4", "pairs": 230, "mean_abs_gray_change_0_to_255": 7.1794749563477795}, "new": {"file": "previews/glass_24s.mp4", "pairs": 230, "mean_abs_gray_change_0_to_255": 10.12102068587869}, "interval_seconds": 1, "sample_fps": 10, "new_over_old": 1.4097159955868532}

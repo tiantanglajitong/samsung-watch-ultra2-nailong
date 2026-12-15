@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Watch Face Format references resources by names in raw XML, outside the Android view system. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/watchface,@xml/watch_face_info,@drawable/background_clean,@drawable/icon_*,@drawable/pane_*,@font/pirata_one,@font/barlow_semi_condensed_*,@string/feels_source,@string/steps_source" />

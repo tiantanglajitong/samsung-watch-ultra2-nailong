@@ -1,0 +1,14 @@
+{
+  "time":         {"x":  8, "y":172, "w":156, "h":72, "font":"pirata_one",                     "size":58, "color":"#FFF0C8", "text":"09:44"},
+  "aod":          {"x":120, "y":196, "w":240, "h":91, "font":"pirata_one",                     "size":56, "color":"#B9B1A1", "text":"09:44"},
+  "weather_icon": {"x":380, "y":121, "w": 52, "h":34, "asset":"icon_cloudy"},
+  "weather":      {"x":367, "y":154, "w": 84, "h":26, "font":"barlow_semi_condensed_medium",   "size":18, "color":"#FEF0CF", "text":"Cloudy"},
+  "feels_label":  {"x":383, "y":207, "w": 80, "h":22, "font":"barlow_semi_condensed_medium",   "size":15, "color":"#1B180F", "text":"FEELS LIKE"},
+  "feels":        {"x":382, "y":222, "w": 82, "h":44, "font":"barlow_semi_condensed_semibold", "size":34, "color":"#1B180F", "text":"14°C"},
+  "heart_icon":   {"x": 85, "y":315, "w": 50, "h":32, "asset":"icon_pulse"},
+  "heart":        {"x": 66, "y":340, "w": 51, "h":42, "font":"barlow_semi_condensed_semibold", "size":32, "color":"#FFF0C8", "text":"72"},
+  "bpm":          {"x":116, "y":349, "w": 30, "h":24, "font":"barlow_semi_condensed_medium",   "size":16, "color":"#FFF0C8", "text":"bpm"},
+  "steps_icon":   {"x":310, "y":328, "w": 28, "h":35, "asset":"icon_steps"},
+  "steps":        {"x":342, "y":313, "w": 90, "h":42, "font":"barlow_semi_condensed_semibold", "size":32, "color":"#FFF0C8", "text":"7,842"},
+  "steps_label":  {"x":351, "y":347, "w": 66, "h":22, "font":"barlow_semi_condensed_medium",   "size":15, "color":"#FFF0C8", "text":"STEPS"}
+}

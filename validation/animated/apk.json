@@ -1,0 +1,29 @@
+{
+  "sha256": "7dd87d2fc8318f152fe50c487198d27015cdb182761753b20115b34165ebb4d2",
+  "bytes": 3270117,
+  "packaged_xml_matches": true,
+  "dex_files": 0,
+  "panes": 133,
+  "animations": 133,
+  "checked_resources": 156,
+  "clocks": [
+    {
+      "x": "0",
+      "y": "0",
+      "width": "156",
+      "height": "72",
+      "format": "hh:mm",
+      "hourFormat": "24",
+      "align": "CENTER"
+    },
+    {
+      "x": "0",
+      "y": "0",
+      "width": "240",
+      "height": "91",
+      "format": "hh:mm",
+      "hourFormat": "24",
+      "align": "CENTER"
+    }
+  ]
+}

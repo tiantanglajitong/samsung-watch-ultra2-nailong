@@ -1,0 +1,1222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480" clipShape="CIRCLE">
+  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+  <Metadata key="PREVIEW_TIME" value="09:44:00" />
+  <Scene backgroundColor="#000000">
+    <Group name="stained_glass" x="0" y="0" width="480" height="480">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <PartImage x="0" y="0" width="480" height="480">
+        <Image resource="background_clean" />
+      </PartImage>
+      <PartImage name="pane_001" alpha="16" x="59" y="306" width="100" height="100">
+        <Transform target="alpha" value="0 + 15.5 * (1.0 - cos((([SECONDS_IN_DAY] * 17621) % 86400) * 0.00007272205216643 + 4.951363540))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_001" />
+      </PartImage>
+      <PartImage name="pane_002" alpha="10" x="7" y="169" width="173" height="95">
+        <Transform target="alpha" value="0 + 10.5 * (1.0 - cos((([SECONDS_IN_DAY] * 12423) % 86400) * 0.00007272205216643 + 2.551400392))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_002" />
+      </PartImage>
+      <PartImage name="pane_003" alpha="10" x="366" y="98" width="95" height="108">
+        <Transform target="alpha" value="0 + 10.5 * (1.0 - cos((([SECONDS_IN_DAY] * 15962) % 86400) * 0.00007272205216643 + 0.151437165))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_003" />
+      </PartImage>
+      <PartImage name="pane_004" alpha="16" x="360" y="181" width="109" height="106">
+        <Transform target="alpha" value="0 + 15.5 * (1.0 - cos((([SECONDS_IN_DAY] * 19501) % 86400) * 0.00007272205216643 + 4.034659150))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_004" />
+      </PartImage>
+      <PartImage name="pane_005" alpha="16" x="281" y="267" width="186" height="121">
+        <Transform target="alpha" value="0 + 15.5 * (1.0 - cos((([SECONDS_IN_DAY] * 14303) % 86400) * 0.00007272205216643 + 1.634695993))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_005" />
+      </PartImage>
+      <PartImage name="pane_006" alpha="14" x="176" y="72" width="138" height="155">
+        <Transform target="alpha" value="0 + 14.0 * (1.0 - cos((([SECONDS_IN_DAY] * 10917) % 86400) * 0.00007272205216643 + 5.517918084))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_006" />
+      </PartImage>
+      <PartImage name="pane_007" alpha="34" x="277" y="133" width="65" height="81">
+        <Transform target="alpha" value="0 + 33.5 * (1.0 - cos((([SECONDS_IN_DAY] * 12644) % 86400) * 0.00007272205216643 + 3.117954849))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_007" />
+      </PartImage>
+      <PartImage name="pane_008" alpha="20" x="177" y="167" width="59" height="74">
+        <Transform target="alpha" value="0 + 19.5 * (1.0 - cos((([SECONDS_IN_DAY] * 16183) % 86400) * 0.00007272205216643 + 0.717991580))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_008" />
+      </PartImage>
+      <PartImage name="pane_009" alpha="34" x="116" y="225" width="74" height="121">
+        <Transform target="alpha" value="0 + 33.5 * (1.0 - cos((([SECONDS_IN_DAY] * 19722) % 86400) * 0.00007272205216643 + 4.601213613))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_009" />
+      </PartImage>
+      <PartImage name="pane_010" alpha="52" x="180" y="234" width="26" height="73">
+        <Transform target="alpha" value="0 + 52.0 * (1.0 - cos((([SECONDS_IN_DAY] * 14524) % 86400) * 0.00007272205216643 + 2.201250467))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_010" />
+      </PartImage>
+      <PartImage name="pane_011" alpha="46" x="182" y="218" width="51" height="90">
+        <Transform target="alpha" value="0 + 46.0 * (1.0 - cos((([SECONDS_IN_DAY] * 18063) % 86400) * 0.00007272205216643 + 6.084472555))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_011" />
+      </PartImage>
+      <PartImage name="pane_012" alpha="34" x="202" y="222" width="48" height="66">
+        <Transform target="alpha" value="0 + 33.5 * (1.0 - cos((([SECONDS_IN_DAY] * 12865) % 86400) * 0.00007272205216643 + 3.684509242))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_012" />
+      </PartImage>
+      <PartImage name="pane_013" alpha="34" x="225" y="183" width="116" height="134">
+        <Transform target="alpha" value="0 + 33.5 * (1.0 - cos((([SECONDS_IN_DAY] * 16404) % 86400) * 0.00007272205216643 + 1.284546065))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_013" />
+      </PartImage>
+      <PartImage name="pane_014" alpha="34" x="323" y="219" width="77" height="83">
+        <Transform target="alpha" value="0 + 33.5 * (1.0 - cos((([SECONDS_IN_DAY] * 19943) % 86400) * 0.00007272205216643 + 5.167768122))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_014" />
+      </PartImage>
+      <PartImage name="pane_015" alpha="52" x="345" y="212" width="39" height="46">
+        <Transform target="alpha" value="0 + 52.0 * (1.0 - cos((([SECONDS_IN_DAY] * 14745) % 86400) * 0.00007272205216643 + 2.767804875))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_015" />
+      </PartImage>
+      <PartImage name="pane_016" alpha="44" x="186" y="279" width="41" height="51">
+        <Transform target="alpha" value="0 + 44.0 * (1.0 - cos((([SECONDS_IN_DAY] * 18284) % 86400) * 0.00007272205216643 + 0.367841690))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_016" />
+      </PartImage>
+      <PartImage name="pane_017" alpha="44" x="212" y="293" width="67" height="63">
+        <Transform target="alpha" value="0 + 44.0 * (1.0 - cos((([SECONDS_IN_DAY] * 13086) % 86400) * 0.00007272205216643 + 4.251063751))">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_017" />
+      </PartImage>
+      <PartImage name="pane_018" alpha="128" x="32" y="90" width="56" height="43">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9534) % 86400) * 0.00007272205216643 + 1.851100535), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_018" />
+      </PartImage>
+      <PartImage name="pane_019" alpha="128" x="19" y="136" width="91" height="30">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10343) % 86400) * 0.00007272205216643 + 5.734322616), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_019" />
+      </PartImage>
+      <PartImage name="pane_020" alpha="128" x="8" y="239" width="64" height="143">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9569) % 86400) * 0.00007272205216643 + 3.334359351), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_020" />
+      </PartImage>
+      <PartImage name="pane_021" alpha="128" x="36" y="267" width="62" height="45">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10378) % 86400) * 0.00007272205216643 + 0.934396119), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_021" />
+      </PartImage>
+      <PartImage name="pane_022" alpha="128" x="100" y="267" width="38" height="34">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9604) % 86400) * 0.00007272205216643 + 4.817618237), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_022" />
+      </PartImage>
+      <PartImage name="pane_023" alpha="128" x="82" y="405" width="46" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10413) % 86400) * 0.00007272205216643 + 2.417654991), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_023" />
+      </PartImage>
+      <PartImage name="pane_024" alpha="128" x="127" y="311" width="110" height="103">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9639) % 86400) * 0.00007272205216643 + 0.017691728), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_024" />
+      </PartImage>
+      <PartImage name="pane_025" alpha="128" x="267" y="258" width="94" height="85">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10448) % 86400) * 0.00007272205216643 + 3.900913803), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_025" />
+      </PartImage>
+      <PartImage name="pane_026" alpha="128" x="326" y="134" width="38" height="80">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9674) % 86400) * 0.00007272205216643 + 1.500950615), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_026" />
+      </PartImage>
+      <PartImage name="pane_027" alpha="128" x="118" y="387" width="76" height="59">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10483) % 86400) * 0.00007272205216643 + 5.384172657), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_027" />
+      </PartImage>
+      <PartImage name="pane_028" alpha="128" x="185" y="372" width="41" height="38">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9709) % 86400) * 0.00007272205216643 + 2.984209436), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_028" />
+      </PartImage>
+      <PartImage name="pane_029" alpha="128" x="141" y="397" width="121" height="71">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10518) % 86400) * 0.00007272205216643 + 0.584246192), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_029" />
+      </PartImage>
+      <PartImage name="pane_030" alpha="128" x="218" y="360" width="78" height="106">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9744) % 86400) * 0.00007272205216643 + 4.467468265), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_030" />
+      </PartImage>
+      <PartImage name="pane_031" alpha="128" x="243" y="354" width="68" height="106">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10553) % 86400) * 0.00007272205216643 + 2.067505089), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_031" />
+      </PartImage>
+      <PartImage name="pane_032" alpha="128" x="256" y="342" width="83" height="114">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9779) % 86400) * 0.00007272205216643 + 5.950727136), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_032" />
+      </PartImage>
+      <PartImage name="pane_033" alpha="128" x="327" y="394" width="33" height="30">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10588) % 86400) * 0.00007272205216643 + 3.550763939), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_033" />
+      </PartImage>
+      <PartImage name="pane_034" alpha="128" x="310" y="385" width="38" height="42">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9814) % 86400) * 0.00007272205216643 + 1.150800670), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_034" />
+      </PartImage>
+      <PartImage name="pane_035" alpha="128" x="333" y="416" width="35" height="28">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10623) % 86400) * 0.00007272205216643 + 5.034022791), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_035" />
+      </PartImage>
+      <PartImage name="pane_036" alpha="128" x="347" y="371" width="79" height="55">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9849) % 86400) * 0.00007272205216643 + 2.634059545), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_036" />
+      </PartImage>
+      <PartImage name="pane_037" alpha="128" x="62" y="62" width="72" height="82">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10658) % 86400) * 0.00007272205216643 + 0.234096280), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_037" />
+      </PartImage>
+      <PartImage name="pane_038" alpha="128" x="90" y="49" width="50" height="84">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9884) % 86400) * 0.00007272205216643 + 4.117318372), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_038" />
+      </PartImage>
+      <PartImage name="pane_039" alpha="128" x="99" y="134" width="56" height="33">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10693) % 86400) * 0.00007272205216643 + 1.717355112), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_039" />
+      </PartImage>
+      <PartImage name="pane_040" alpha="128" x="124" y="79" width="23" height="32">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9919) % 86400) * 0.00007272205216643 + 5.600577206), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_040" />
+      </PartImage>
+      <PartImage name="pane_041" alpha="128" x="107" y="40" width="51" height="47">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10728) % 86400) * 0.00007272205216643 + 3.200613999), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_041" />
+      </PartImage>
+      <PartImage name="pane_042" alpha="128" x="119" y="25" width="50" height="42">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9954) % 86400) * 0.00007272205216643 + 0.800650753), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_042" />
+      </PartImage>
+      <PartImage name="pane_043" alpha="128" x="147" y="19" width="32" height="34">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10763) % 86400) * 0.00007272205216643 + 4.683872820), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_043" />
+      </PartImage>
+      <PartImage name="pane_044" alpha="128" x="162" y="16" width="24" height="29">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9989) % 86400) * 0.00007272205216643 + 2.283909595), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_044" />
+      </PartImage>
+      <PartImage name="pane_045" alpha="128" x="173" y="12" width="21" height="28">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9215) % 86400) * 0.00007272205216643 + 6.167131710), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_045" />
+      </PartImage>
+      <PartImage name="pane_046" alpha="128" x="188" y="10" width="16" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10024) % 86400) * 0.00007272205216643 + 3.767168459), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_046" />
+      </PartImage>
+      <PartImage name="pane_047" alpha="128" x="196" y="8" width="16" height="23">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9250) % 86400) * 0.00007272205216643 + 1.367205233), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_047" />
+      </PartImage>
+      <PartImage name="pane_048" alpha="128" x="206" y="7" width="15" height="22">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10059) % 86400) * 0.00007272205216643 + 5.250427301), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_048" />
+      </PartImage>
+      <PartImage name="pane_049" alpha="128" x="217" y="6" width="12" height="21">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9285) % 86400) * 0.00007272205216643 + 2.850464051), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_049" />
+      </PartImage>
+      <PartImage name="pane_050" alpha="128" x="226" y="6" width="14" height="20">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10094) % 86400) * 0.00007272205216643 + 0.450500833), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_050" />
+      </PartImage>
+      <PartImage name="pane_051" alpha="128" x="241" y="6" width="12" height="20">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9320) % 86400) * 0.00007272205216643 + 4.333722942), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_051" />
+      </PartImage>
+      <PartImage name="pane_052" alpha="128" x="251" y="7" width="13" height="20">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10129) % 86400) * 0.00007272205216643 + 1.933759694), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_052" />
+      </PartImage>
+      <PartImage name="pane_053" alpha="128" x="260" y="8" width="15" height="21">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9355) % 86400) * 0.00007272205216643 + 5.816981745), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_053" />
+      </PartImage>
+      <PartImage name="pane_054" alpha="128" x="268" y="9" width="20" height="24">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10164) % 86400) * 0.00007272205216643 + 3.417018568), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_054" />
+      </PartImage>
+      <PartImage name="pane_055" alpha="128" x="279" y="12" width="24" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9390) % 86400) * 0.00007272205216643 + 1.017055339), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_055" />
+      </PartImage>
+      <PartImage name="pane_056" alpha="128" x="289" y="16" width="25" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10199) % 86400) * 0.00007272205216643 + 4.900277362), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_056" />
+      </PartImage>
+      <PartImage name="pane_057" alpha="128" x="297" y="19" width="31" height="31">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9425) % 86400) * 0.00007272205216643 + 2.500314135), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_057" />
+      </PartImage>
+      <PartImage name="pane_058" alpha="128" x="307" y="28" width="29" height="39">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10234) % 86400) * 0.00007272205216643 + 0.100350973), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_058" />
+      </PartImage>
+      <PartImage name="pane_059" alpha="128" x="324" y="50" width="21" height="34">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9460) % 86400) * 0.00007272205216643 + 3.983573005), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_059" />
+      </PartImage>
+      <PartImage name="pane_060" alpha="128" x="330" y="77" width="24" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10269) % 86400) * 0.00007272205216643 + 1.583609809), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_060" />
+      </PartImage>
+      <PartImage name="pane_061" alpha="128" x="337" y="101" width="27" height="28">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9495) % 86400) * 0.00007272205216643 + 5.466831862), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_061" />
+      </PartImage>
+      <PartImage name="pane_062" alpha="128" x="337" y="118" width="28" height="24">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10304) % 86400) * 0.00007272205216643 + 3.066868626), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_062" />
+      </PartImage>
+      <PartImage name="pane_063" alpha="128" x="352" y="67" width="47" height="34">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9530) % 86400) * 0.00007272205216643 + 0.666905397), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_063" />
+      </PartImage>
+      <PartImage name="pane_064" alpha="128" x="328" y="25" width="32" height="65">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10339) % 86400) * 0.00007272205216643 + 4.550127498), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_064" />
+      </PartImage>
+      <PartImage name="pane_065" alpha="128" x="356" y="99" width="15" height="32">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9565) % 86400) * 0.00007272205216643 + 2.150164216), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_065" />
+      </PartImage>
+      <PartImage name="pane_066" alpha="128" x="341" y="31" width="50" height="52">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10374) % 86400) * 0.00007272205216643 + 6.033386311), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_066" />
+      </PartImage>
+      <PartImage name="pane_067" alpha="128" x="363" y="75" width="57" height="51">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9600) % 86400) * 0.00007272205216643 + 3.633423086), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_067" />
+      </PartImage>
+      <PartImage name="pane_068" alpha="128" x="155" y="141" width="18" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10409) % 86400) * 0.00007272205216643 + 1.233459862), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_068" />
+      </PartImage>
+      <PartImage name="pane_069" alpha="128" x="148" y="114" width="15" height="25">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9635) % 86400) * 0.00007272205216643 + 5.116681961), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_069" />
+      </PartImage>
+      <PartImage name="pane_070" alpha="128" x="150" y="86" width="27" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10444) % 86400) * 0.00007272205216643 + 2.716718678), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_070" />
+      </PartImage>
+      <PartImage name="pane_071" alpha="128" x="169" y="61" width="27" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9670) % 86400) * 0.00007272205216643 + 0.316755490), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_071" />
+      </PartImage>
+      <PartImage name="pane_072" alpha="128" x="193" y="42" width="30" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10479) % 86400) * 0.00007272205216643 + 4.199977543), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_072" />
+      </PartImage>
+      <PartImage name="pane_073" alpha="128" x="224" y="32" width="32" height="25">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9705) % 86400) * 0.00007272205216643 + 1.800014317), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_073" />
+      </PartImage>
+      <PartImage name="pane_074" alpha="128" x="258" y="42" width="29" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10514) % 86400) * 0.00007272205216643 + 5.683236445), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_074" />
+      </PartImage>
+      <PartImage name="pane_075" alpha="128" x="285" y="61" width="27" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9740) % 86400) * 0.00007272205216643 + 3.283273149), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_075" />
+      </PartImage>
+      <PartImage name="pane_076" alpha="128" x="304" y="86" width="24" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10549) % 86400) * 0.00007272205216643 + 0.883309926), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_076" />
+      </PartImage>
+      <PartImage name="pane_077" alpha="128" x="316" y="114" width="15" height="25">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9775) % 86400) * 0.00007272205216643 + 4.766532046), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_077" />
+      </PartImage>
+      <PartImage name="pane_078" alpha="128" x="315" y="141" width="11" height="19">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10584) % 86400) * 0.00007272205216643 + 2.366568767), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_078" />
+      </PartImage>
+      <PartImage name="pane_079" alpha="128" x="146" y="127" width="15" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9810) % 86400) * 0.00007272205216643 + 6.249790862), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_079" />
+      </PartImage>
+      <PartImage name="pane_080" alpha="128" x="146" y="91" width="13" height="34">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10619) % 86400) * 0.00007272205216643 + 3.849827661), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_080" />
+      </PartImage>
+      <PartImage name="pane_081" alpha="128" x="153" y="65" width="21" height="26">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9845) % 86400) * 0.00007272205216643 + 1.449864439), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_081" />
+      </PartImage>
+      <PartImage name="pane_082" alpha="128" x="174" y="39" width="30" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10654) % 86400) * 0.00007272205216643 + 5.333086490), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_082" />
+      </PartImage>
+      <PartImage name="pane_083" alpha="128" x="205" y="31" width="34" height="23">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9880) % 86400) * 0.00007272205216643 + 2.933123283), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_083" />
+      </PartImage>
+      <PartImage name="pane_084" alpha="128" x="242" y="31" width="34" height="23">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10689) % 86400) * 0.00007272205216643 + 0.533160063), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_084" />
+      </PartImage>
+      <PartImage name="pane_085" alpha="128" x="277" y="39" width="29" height="27">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9915) % 86400) * 0.00007272205216643 + 4.416382082), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_085" />
+      </PartImage>
+      <PartImage name="pane_086" alpha="128" x="306" y="67" width="20" height="24">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10724) % 86400) * 0.00007272205216643 + 2.016418901), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_086" />
+      </PartImage>
+      <PartImage name="pane_087" alpha="128" x="319" y="92" width="15" height="33">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9950) % 86400) * 0.00007272205216643 + 5.899640930), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_087" />
+      </PartImage>
+      <PartImage name="pane_088" alpha="128" x="319" y="127" width="14" height="23">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10759) % 86400) * 0.00007272205216643 + 3.499677757), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_088" />
+      </PartImage>
+      <PartImage name="pane_089" alpha="128" x="183" y="169" width="10" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9985) % 86400) * 0.00007272205216643 + 1.099714485), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_089" />
+      </PartImage>
+      <PartImage name="pane_090" alpha="128" x="178" y="164" width="10" height="10">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9211) % 86400) * 0.00007272205216643 + 4.982936575), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_090" />
+      </PartImage>
+      <PartImage name="pane_091" alpha="128" x="173" y="158" width="11" height="10">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10020) % 86400) * 0.00007272205216643 + 2.582973343), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_091" />
+      </PartImage>
+      <PartImage name="pane_092" alpha="128" x="172" y="152" width="9" height="10">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9246) % 86400) * 0.00007272205216643 + 0.183010121), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_092" />
+      </PartImage>
+      <PartImage name="pane_093" alpha="128" x="168" y="146" width="10" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10055) % 86400) * 0.00007272205216643 + 4.066232219), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_093" />
+      </PartImage>
+      <PartImage name="pane_094" alpha="128" x="164" y="140" width="12" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9281) % 86400) * 0.00007272205216643 + 1.666268948), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_094" />
+      </PartImage>
+      <PartImage name="pane_095" alpha="128" x="163" y="133" width="10" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10090) % 86400) * 0.00007272205216643 + 5.549491051), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_095" />
+      </PartImage>
+      <PartImage name="pane_096" alpha="128" x="163" y="126" width="9" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9316) % 86400) * 0.00007272205216643 + 3.149527798), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_096" />
+      </PartImage>
+      <PartImage name="pane_097" alpha="128" x="163" y="119" width="8" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10125) % 86400) * 0.00007272205216643 + 0.749564593), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_097" />
+      </PartImage>
+      <PartImage name="pane_098" alpha="128" x="163" y="111" width="9" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9351) % 86400) * 0.00007272205216643 + 4.632786650), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_098" />
+      </PartImage>
+      <PartImage name="pane_099" alpha="128" x="164" y="104" width="9" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10160) % 86400) * 0.00007272205216643 + 2.232823426), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_099" />
+      </PartImage>
+      <PartImage name="pane_100" alpha="128" x="167" y="98" width="8" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9386) % 86400) * 0.00007272205216643 + 6.116045525), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_100" />
+      </PartImage>
+      <PartImage name="pane_101" alpha="128" x="171" y="92" width="7" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10195) % 86400) * 0.00007272205216643 + 3.716082251), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_101" />
+      </PartImage>
+      <PartImage name="pane_102" alpha="128" x="176" y="86" width="6" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9421) % 86400) * 0.00007272205216643 + 1.316119047), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_102" />
+      </PartImage>
+      <PartImage name="pane_103" alpha="128" x="180" y="80" width="7" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10230) % 86400) * 0.00007272205216643 + 5.199341120), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_103" />
+      </PartImage>
+      <PartImage name="pane_104" alpha="128" x="184" y="75" width="8" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9456) % 86400) * 0.00007272205216643 + 2.799377884), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_104" />
+      </PartImage>
+      <PartImage name="pane_105" alpha="128" x="189" y="71" width="9" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10265) % 86400) * 0.00007272205216643 + 0.399414653), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_105" />
+      </PartImage>
+      <PartImage name="pane_106" alpha="128" x="195" y="67" width="9" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9491) % 86400) * 0.00007272205216643 + 4.282636767), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_106" />
+      </PartImage>
+      <PartImage name="pane_107" alpha="128" x="201" y="63" width="10" height="10">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10300) % 86400) * 0.00007272205216643 + 1.882673535), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_107" />
+      </PartImage>
+      <PartImage name="pane_108" alpha="128" x="207" y="60" width="10" height="11">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9526) % 86400) * 0.00007272205216643 + 5.765895575), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_108" />
+      </PartImage>
+      <PartImage name="pane_109" alpha="128" x="213" y="58" width="10" height="12">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10335) % 86400) * 0.00007272205216643 + 3.365932357), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_109" />
+      </PartImage>
+      <PartImage name="pane_110" alpha="128" x="220" y="57" width="9" height="13">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9561) % 86400) * 0.00007272205216643 + 0.965969158), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_110" />
+      </PartImage>
+      <PartImage name="pane_111" alpha="128" x="227" y="56" width="8" height="13">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10370) % 86400) * 0.00007272205216643 + 4.849191211), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_111" />
+      </PartImage>
+      <PartImage name="pane_112" alpha="128" x="233" y="55" width="7" height="14">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9596) % 86400) * 0.00007272205216643 + 2.449227950), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_112" />
+      </PartImage>
+      <PartImage name="pane_113" alpha="128" x="240" y="55" width="7" height="14">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10405) % 86400) * 0.00007272205216643 + 0.049264782), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_113" />
+      </PartImage>
+      <PartImage name="pane_114" alpha="128" x="246" y="56" width="8" height="14">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9631) % 86400) * 0.00007272205216643 + 3.932486814), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_114" />
+      </PartImage>
+      <PartImage name="pane_115" alpha="128" x="252" y="57" width="9" height="14">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10440) % 86400) * 0.00007272205216643 + 1.532523592), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_115" />
+      </PartImage>
+      <PartImage name="pane_116" alpha="128" x="257" y="58" width="11" height="15">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9666) % 86400) * 0.00007272205216643 + 5.415745670), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_116" />
+      </PartImage>
+      <PartImage name="pane_117" alpha="128" x="262" y="60" width="12" height="16">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10475) % 86400) * 0.00007272205216643 + 3.015782452), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_117" />
+      </PartImage>
+      <PartImage name="pane_118" alpha="128" x="267" y="63" width="13" height="16">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9701) % 86400) * 0.00007272205216643 + 0.615819226), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_118" />
+      </PartImage>
+      <PartImage name="pane_119" alpha="128" x="272" y="67" width="14" height="15">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10510) % 86400) * 0.00007272205216643 + 4.499041273), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_119" />
+      </PartImage>
+      <PartImage name="pane_120" alpha="128" x="277" y="70" width="15" height="15">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9736) % 86400) * 0.00007272205216643 + 2.099078049), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_120" />
+      </PartImage>
+      <PartImage name="pane_121" alpha="128" x="281" y="75" width="16" height="14">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10545) % 86400) * 0.00007272205216643 + 5.982300144), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_121" />
+      </PartImage>
+      <PartImage name="pane_122" alpha="128" x="286" y="80" width="15" height="13">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9771) % 86400) * 0.00007272205216643 + 3.582336902), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_122" />
+      </PartImage>
+      <PartImage name="pane_123" alpha="128" x="290" y="86" width="15" height="12">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10580) % 86400) * 0.00007272205216643 + 1.182373700), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_123" />
+      </PartImage>
+      <PartImage name="pane_124" alpha="128" x="294" y="92" width="15" height="11">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9806) % 86400) * 0.00007272205216643 + 5.065595740), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_124" />
+      </PartImage>
+      <PartImage name="pane_125" alpha="128" x="297" y="98" width="15" height="10">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10615) % 86400) * 0.00007272205216643 + 2.665632566), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_125" />
+      </PartImage>
+      <PartImage name="pane_126" alpha="128" x="301" y="105" width="14" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9841) % 86400) * 0.00007272205216643 + 0.265669320), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_126" />
+      </PartImage>
+      <PartImage name="pane_127" alpha="128" x="304" y="111" width="13" height="9">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10650) % 86400) * 0.00007272205216643 + 4.148891350), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_127" />
+      </PartImage>
+      <PartImage name="pane_128" alpha="128" x="307" y="119" width="11" height="7">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9876) % 86400) * 0.00007272205216643 + 1.748928126), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_128" />
+      </PartImage>
+      <PartImage name="pane_129" alpha="128" x="309" y="126" width="9" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10685) % 86400) * 0.00007272205216643 + 5.632150224), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_129" />
+      </PartImage>
+      <PartImage name="pane_130" alpha="128" x="311" y="133" width="6" height="8">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9911) % 86400) * 0.00007272205216643 + 3.232186991), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_130" />
+      </PartImage>
+      <PartImage name="pane_131" alpha="128" x="313" y="141" width="3" height="6">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10720) % 86400) * 0.00007272205216643 + 0.832223749), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_131" />
+      </PartImage>
+      <PartImage name="pane_132" alpha="128" x="163" y="160" width="10" height="11">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 9946) % 86400) * 0.00007272205216643 + 4.715445848), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_132" />
+      </PartImage>
+      <PartImage name="pane_133" alpha="128" x="167" y="163" width="16" height="20">
+        <Transform target="alpha" value="255.0 * clamp(0.5 - 0.72 * cos((([SECONDS_IN_DAY] * 10755) % 86400) * 0.00007272205216643 + 2.315482580), 0.0, 1.0)">
+          <Animation duration="1" interpolation="LINEAR" fps="10" />
+        </Transform>
+        <Image resource="pane_133" />
+      </PartImage>
+    </Group>
+    <Group name="illuminated_data" x="0" y="0" width="480" height="480" alpha="255">
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <DigitalClock x="8" y="172" width="156" height="72">
+        <TimeText x="0" y="0" width="156" height="72" format="hh:mm" hourFormat="24" align="CENTER">
+          <Font family="pirata_one" size="58" color="#FFF0C8" />
+        </TimeText>
+      </DigitalClock>
+      <Condition>
+        <Expressions>
+          <Expression name="available">[WEATHER.IS_AVAILABLE] == 1</Expression>
+        </Expressions>
+        <Compare expression="available">
+          <Condition>
+            <Expressions>
+              <Expression name="code_1">[WEATHER.CONDITION] == 1</Expression>
+              <Expression name="code_2">[WEATHER.CONDITION] == 2</Expression>
+              <Expression name="code_3">[WEATHER.CONDITION] == 3</Expression>
+              <Expression name="code_4">[WEATHER.CONDITION] == 4</Expression>
+              <Expression name="code_5">[WEATHER.CONDITION] == 5</Expression>
+              <Expression name="code_6">[WEATHER.CONDITION] == 6</Expression>
+              <Expression name="code_7">[WEATHER.CONDITION] == 7</Expression>
+              <Expression name="code_8">[WEATHER.CONDITION] == 8</Expression>
+              <Expression name="code_9">[WEATHER.CONDITION] == 9</Expression>
+              <Expression name="code_10">[WEATHER.CONDITION] == 10</Expression>
+              <Expression name="code_11">[WEATHER.CONDITION] == 11</Expression>
+              <Expression name="code_12">[WEATHER.CONDITION] == 12</Expression>
+              <Expression name="code_13">[WEATHER.CONDITION] == 13</Expression>
+              <Expression name="code_14">[WEATHER.CONDITION] == 14</Expression>
+              <Expression name="code_15">[WEATHER.CONDITION] == 15</Expression>
+            </Expressions>
+            <Compare expression="code_1">
+              <Condition>
+                <Expressions>
+                  <Expression name="day">[WEATHER.IS_DAY] == 1</Expression>
+                </Expressions>
+                <Compare expression="day">
+                  <PartImage x="380" y="121" width="52" height="34">
+                    <Image resource="icon_sunny" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <PartImage x="380" y="121" width="52" height="34">
+                    <Image resource="icon_clear_night" />
+                  </PartImage>
+                </Default>
+              </Condition>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Clear</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_2">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_cloudy" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Cloudy</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_3">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_fog" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Fog</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_4">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_heavy_rain" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="16" color="#FEF0CF">Heavy rain</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_5">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_heavy_snow" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="16" color="#FEF0CF">Heavy snow</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_6">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_rain" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Rain</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_7">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_snow" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Snow</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_8">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_sunny" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Sunny</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_9">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_storm" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">T-storm</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_10">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_sleet" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Sleet</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_11">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_light_snow" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="16" color="#FEF0CF">Light snow</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_12">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_light_rain" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="16" color="#FEF0CF">Light rain</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_13">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_mist" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Mist</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_14">
+              <Condition>
+                <Expressions>
+                  <Expression name="day">[WEATHER.IS_DAY] == 1</Expression>
+                </Expressions>
+                <Compare expression="day">
+                  <PartImage x="380" y="121" width="52" height="34">
+                    <Image resource="icon_partly" />
+                  </PartImage>
+                </Compare>
+                <Default>
+                  <PartImage x="380" y="121" width="52" height="34">
+                    <Image resource="icon_partly_night" />
+                  </PartImage>
+                </Default>
+              </Condition>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="14" color="#FEF0CF">Partly cloudy</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Compare expression="code_15">
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_windy" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">Windy</Font>
+                </Text>
+              </PartText>
+            </Compare>
+            <Default>
+              <PartImage x="380" y="121" width="52" height="34">
+                <Image resource="icon_unknown" />
+              </PartImage>
+              <PartText x="367" y="154" width="84" height="26">
+                <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                  <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">--</Font>
+                </Text>
+              </PartText>
+            </Default>
+          </Condition>
+          <Condition>
+            <Expressions>
+              <Expression name="stale">[WEATHER.IS_ERROR] == 1</Expression>
+            </Expressions>
+            <Compare expression="stale">
+              <PartText x="433" y="131" width="10" height="22">
+                <Text align="CENTER">
+                  <Font family="barlow_semi_condensed_medium" size="16" color="#FEF0CF">!</Font>
+                </Text>
+              </PartText>
+            </Compare>
+          </Condition>
+        </Compare>
+        <Default>
+          <PartImage x="380" y="121" width="52" height="34">
+            <Image resource="icon_unknown" />
+          </PartImage>
+          <PartText x="367" y="154" width="84" height="26">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="barlow_semi_condensed_medium" size="18" color="#FEF0CF">--</Font>
+            </Text>
+          </PartText>
+        </Default>
+      </Condition>
+      <PartText x="383" y="207" width="80" height="22">
+        <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+          <Font family="barlow_semi_condensed_medium" size="15" color="#1B180F">FEELS LIKE</Font>
+        </Text>
+      </PartText>
+      <PartText x="351" y="347" width="66" height="22">
+        <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+          <Font family="barlow_semi_condensed_medium" size="15" color="#FFF0C8">STEPS</Font>
+        </Text>
+      </PartText>
+      <PartText x="116" y="349" width="30" height="24">
+        <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+          <Font family="barlow_semi_condensed_medium" size="16" color="#FFF0C8">bpm</Font>
+        </Text>
+      </PartText>
+      <PartImage x="85" y="315" width="50" height="32">
+        <Image resource="icon_pulse" />
+      </PartImage>
+      <PartImage x="310" y="328" width="28" height="35">
+        <Image resource="icon_steps" />
+      </PartImage>
+      <Condition>
+        <Expressions>
+          <Expression name="measured">round([HEART_RATE]) &gt; 0</Expression>
+        </Expressions>
+        <Compare expression="measured">
+          <PartText x="66" y="340" width="51" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="barlow_semi_condensed_semibold" size="32" color="#FFF0C8">
+                <Template>%s<Parameter expression="round([HEART_RATE])" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Compare>
+        <Default>
+          <PartText x="66" y="340" width="51" height="42">
+            <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+              <Font family="barlow_semi_condensed_semibold" size="32" color="#FFF0C8">--</Font>
+            </Text>
+          </PartText>
+        </Default>
+      </Condition>
+    </Group>
+    <ComplicationSlot x="382" y="222" width="82" height="44" slotId="1" name="feels" displayName="@string/feels_source" isCustomizable="TRUE" supportedTypes="SHORT_TEXT EMPTY">
+      <BoundingBox x="0" y="0" width="82" height="44" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <Condition>
+              <Expressions>
+                <Expression name="over_6">textLength([COMPLICATION.TEXT]) &gt; 6</Expression>
+                <Expression name="over_5">textLength([COMPLICATION.TEXT]) &gt; 5</Expression>
+                <Expression name="over_4">textLength([COMPLICATION.TEXT]) &gt; 4</Expression>
+              </Expressions>
+              <Compare expression="over_6">
+                <PartText x="0" y="0" width="82" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="20" color="#1B180F">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Compare>
+              <Compare expression="over_5">
+                <PartText x="0" y="0" width="82" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="24" color="#1B180F">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Compare>
+              <Compare expression="over_4">
+                <PartText x="0" y="0" width="82" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="30" color="#1B180F">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Compare>
+              <Default>
+                <PartText x="0" y="0" width="82" height="44">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="34" color="#1B180F">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Default>
+            </Condition>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="82" height="44">
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="barlow_semi_condensed_semibold" size="34" color="#1B180F">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="0" y="0" width="82" height="44">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="barlow_semi_condensed_semibold" size="34" color="#1B180F">--</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <ComplicationSlot x="342" y="313" width="90" height="42" slotId="2" name="steps" displayName="@string/steps_source" isCustomizable="FALSE" supportedTypes="SHORT_TEXT EMPTY">
+      <BoundingBox x="0" y="0" width="90" height="42" />
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+      <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT" />
+      <Complication type="SHORT_TEXT">
+        <Condition>
+          <Expressions>
+            <Expression name="has_text">textLength([COMPLICATION.TEXT]) &gt; 0</Expression>
+          </Expressions>
+          <Compare expression="has_text">
+            <Condition>
+              <Expressions>
+                <Expression name="over_6">textLength([COMPLICATION.TEXT]) &gt; 6</Expression>
+              </Expressions>
+              <Compare expression="over_6">
+                <PartText x="0" y="0" width="90" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="24" color="#FFF0C8">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Compare>
+              <Default>
+                <PartText x="0" y="0" width="90" height="42">
+                  <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                    <Font family="barlow_semi_condensed_semibold" size="32" color="#FFF0C8">
+                      <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                    </Font>
+                  </Text>
+                </PartText>
+              </Default>
+            </Condition>
+          </Compare>
+          <Default>
+            <PartText x="0" y="0" width="90" height="42">
+              <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+                <Font family="barlow_semi_condensed_semibold" size="32" color="#FFF0C8">--</Font>
+              </Text>
+            </PartText>
+          </Default>
+        </Condition>
+      </Complication>
+      <Complication type="EMPTY">
+        <PartText x="0" y="0" width="90" height="42">
+          <Text align="CENTER" maxLines="1" ellipsis="TRUE">
+            <Font family="barlow_semi_condensed_semibold" size="32" color="#FFF0C8">--</Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
+    <Group name="ambient_time" x="0" y="0" width="480" height="480" alpha="0">
+      <Variant mode="AMBIENT" target="alpha" value="255" />
+      <DigitalClock x="120" y="196" width="240" height="91">
+        <TimeText x="0" y="0" width="240" height="91" format="hh:mm" hourFormat="24" align="CENTER">
+          <Font family="pirata_one" size="56" color="#B9B1A1" />
+        </TimeText>
+      </DigitalClock>
+    </Group>
+  </Scene>
+</WatchFace>

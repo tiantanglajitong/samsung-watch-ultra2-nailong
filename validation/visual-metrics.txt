@@ -1,0 +1,16 @@
+Desktop Java2D simulation | 480 x 480 | integer pixel coverage, any non-black channel
+00:00: active ink 107.00 x 44.66, AOD center (240.00, 240.29), lit 1.618%
+08:08: active ink 107.00 x 44.66, AOD center (240.00, 240.29), lit 1.600%
+09:44: active ink 105.84 x 44.66, AOD center (241.12, 240.29), lit 1.360%
+11:11: active ink 67.98 x 44.66, AOD center (239.13, 240.29), lit 0.862%
+20:58: active ink 106.89 x 46.58, AOD center (238.83, 239.93), lit 1.454%
+23:59: active ink 105.67 x 46.58, AOD center (238.83, 239.93), lit 1.319%
+1440 times; maximum active glyph width 107.58; maximum AOD ink offset x 1.70 / y 0.54.
+Max simulated lit fraction: 2928/180960 = 1.618% at 00:00
+240: 45.88 x 23.08, box 51 x 42, fits true
+99,999: 81.66 x 25.53, box 90 x 42, fits true
+-15°C: 59.46 x 24.47, box 82 x 44, fits true
+40°C: 63.24 x 27.84, box 82 x 44, fits true
+104°F: 64.77 x 24.56, box 82 x 44, fits true
+Partly cloudy: 69.91 x 12.59, box 84 x 26, fits true
+Heavy snow: 73.00 x 14.39, box 84 x 26, fits true
